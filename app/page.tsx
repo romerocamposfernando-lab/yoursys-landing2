@@ -275,13 +275,13 @@ export default function YourSysLandingPage() {
             
 
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-black leading-[0.95] tracking-tight mb-8">
-              Simplifica
+              Llevemos tu
               <br />
-              pedidos y pagos
+              restaurante a
               <br />
-              con{" "}
+              otro{" "}
               <span className="bg-gradient-to-r from-cyan-300 via-blue-400 to-violet-400 bg-clip-text text-transparent">
-                YourSyS
+                nivel
               </span>
             </h1>
 
